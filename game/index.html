@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebell Pier — a moonlit fishing game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🔔🎣 Tidebell Pier</h1>
+  <p class="tag">One pier, one lantern, eight species — beat the day's quota before dusk.</p>
+</header>
+<main>
+  <section class="stage">
+    <canvas id="scene" width="920" height="600" aria-label="Fishing pier at dusk"></canvas>
+    <div id="message" role="status"></div>
+  </section>
+  <aside class="panel">
+    <div id="quota"></div>
+    <div id="stats"></div>
+    <h2>Bait &amp; shop</h2>
+    <div id="baitrow"></div>
+    <h2>Creel log</h2>
+    <div id="log"></div>
+    <h2>How to fish</h2>
+    <ul class="help">
+      <li><b>Hold</b> SPACE / mouse to charge, <b>release</b> to cast — power picks Shallows, Reedbed or The Deep.</li>
+      <li>Ignore the <i>nibble</i> taps. Strike only on the red <b>!</b> bite.</li>
+      <li>Reeling: <b>hold</b> to pull, <b>ease off</b> when it surges or the line snaps.</li>
+      <li><b>1/2/3</b> bait · <b>B</b> buy bait · <b>U</b> upgrade rod · <b>N</b> next day · <b>P</b> pause · <b>R</b> restart</li>
+    </ul>
+    <button id="pausebtn">⏸ Pause (P)</button>
+  </aside>
+</main>
+<footer>Original game · no build step · add <code>?seed=1234</code> to replay an evening</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
